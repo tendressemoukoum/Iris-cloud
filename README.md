@@ -4,7 +4,7 @@ Objectif : prédire l'espèce d'une fleur Iris (setosa, versicolor, virginica) �
 
 Prérequis : Python 3.12, Poetry.
 
-Installation : poetry install
+Installation : poetry install --no--root 
 
 Données : placer iris.csv (Kaggle) dans data/raw/
 
